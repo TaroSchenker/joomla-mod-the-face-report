@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>MOD_THEFACEREPORT_STYLE_FINDER</name>
+    <author>The Face Report (Known by One, LLC)</author>
+    <creationDate>2026-12-15</creationDate>
+    <copyright>(C) 2026 Known by One, LLC. All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <authorEmail>contact@thefacereport.com</authorEmail>
+    <authorUrl>https://thefacereport.com/</authorUrl>
+    <version>1.0.0</version>
+    <description>MOD_THEFACEREPORT_STYLE_FINDER_XML_DESCRIPTION</description>
+    <namespace path="src">KnownByOne\Module\TheFaceReportStyleFinder</namespace>
+    <files>
+        <filename>LICENSE.txt</filename>
+        <folder module="mod_thefacereport_style_finder">services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+        <folder>language</folder>
+        <folder>data</folder>
+        <folder>media</folder>
+    </files>
+    <media destination="mod_thefacereport_style_finder" folder="media">
+        <folder>css</folder>
+        <folder>js</folder>
+    </media>
+    <languages>
+        <language tag="en-GB">language/en-GB/mod_thefacereport_style_finder.ini</language>
+        <language tag="en-GB">language/en-GB/mod_thefacereport_style_finder.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="theme"
+                    type="list"
+                    label="MOD_THEFACEREPORT_STYLE_FINDER_FIELD_THEME_LABEL"
+                    description="MOD_THEFACEREPORT_STYLE_FINDER_FIELD_THEME_DESC"
+                    default="light"
+                >
+                    <option value="light">MOD_THEFACEREPORT_STYLE_FINDER_THEME_LIGHT</option>
+                    <option value="dark">MOD_THEFACEREPORT_STYLE_FINDER_THEME_DARK</option>
+                </field>
+                <field
+                    name="default_mode"
+                    type="list"
+                    label="MOD_THEFACEREPORT_STYLE_FINDER_FIELD_MODE_LABEL"
+                    description="MOD_THEFACEREPORT_STYLE_FINDER_FIELD_MODE_DESC"
+                    default="quiz"
+                >
+                    <option value="quiz">MOD_THEFACEREPORT_STYLE_FINDER_MODE_QUIZ</option>
+                    <option value="browse">MOD_THEFACEREPORT_STYLE_FINDER_MODE_BROWSE</option>
+                </field>
+                <field
+                    name="default_shape"
+                    type="list"
+                    label="MOD_THEFACEREPORT_STYLE_FINDER_FIELD_SHAPE_LABEL"
+                    description="MOD_THEFACEREPORT_STYLE_FINDER_FIELD_SHAPE_DESC"
+                    default="oval"
+                >
+                    <option value="oval">MOD_THEFACEREPORT_STYLE_FINDER_SHAPE_OVAL</option>
+                    <option value="round">MOD_THEFACEREPORT_STYLE_FINDER_SHAPE_ROUND</option>
+                    <option value="square">MOD_THEFACEREPORT_STYLE_FINDER_SHAPE_SQUARE</option>
+                    <option value="heart">MOD_THEFACEREPORT_STYLE_FINDER_SHAPE_HEART</option>
+                    <option value="diamond">MOD_THEFACEREPORT_STYLE_FINDER_SHAPE_DIAMOND</option>
+                    <option value="oblong">MOD_THEFACEREPORT_STYLE_FINDER_SHAPE_OBLONG</option>
+                </field>
+                <field
+                    name="show_title"
+                    type="radio"
+                    label="MOD_THEFACEREPORT_STYLE_FINDER_FIELD_SHOW_TITLE_LABEL"
+                    description="MOD_THEFACEREPORT_STYLE_FINDER_FIELD_SHOW_TITLE_DESC"
+                    default="1"
+                    layout="joomla.form.field.radio.switcher"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field
+                    name="widget_title"
+                    type="text"
+                    label="MOD_THEFACEREPORT_STYLE_FINDER_FIELD_TITLE_LABEL"
+                    description="MOD_THEFACEREPORT_STYLE_FINDER_FIELD_TITLE_DESC"
+                    default="Face Shape Style Finder"
+                    filter="string"
+                />
+            </fieldset>
+        </fields>
+    </config>
+    <updateservers>
+        <server type="extension" priority="1" name="The Face Report Style Finder Updates">https://raw.githubusercontent.com/TaroSchenker/joomla-mod-the-face-report/main/updates.xml</server>
+    </updateservers>
+</extension>

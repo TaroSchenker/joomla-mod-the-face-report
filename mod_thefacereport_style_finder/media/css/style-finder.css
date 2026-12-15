@@ -1,0 +1,369 @@
+/* The Face Report Style Finder — Joomla 4/5/6 Module Styles */
+.tfrsf-joomla {
+  --tfrsf-bg: #ffffff;
+  --tfrsf-surface: #f5f4f0;
+  --tfrsf-ink: #17171a;
+  --tfrsf-body: #4b4b53;
+  --tfrsf-muted: #5f5f69;
+  --tfrsf-rule: #dcdad4;
+  --tfrsf-accent: #9f1239;
+  --tfrsf-accent-hover: #881337;
+  --tfrsf-accent-tint: #fbf1f3;
+  --tfrsf-spine: #9f1239;
+  --tfrsf-radius: 10px;
+  --tfrsf-shadow: 0 12px 30px -18px rgba(23, 23, 26, 0.16);
+  box-sizing: border-box;
+  color: var(--tfrsf-ink);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  max-width: 44rem;
+  width: 100%;
+}
+
+.tfrsf-joomla *,
+.tfrsf-joomla *::before,
+.tfrsf-joomla *::after {
+  box-sizing: border-box;
+}
+
+.tfrsf-joomla--dark {
+  --tfrsf-bg: #141417;
+  --tfrsf-surface: #1e1e23;
+  --tfrsf-ink: #fafafa;
+  --tfrsf-body: #d4d2cc;
+  --tfrsf-muted: #a8a6a1;
+  --tfrsf-rule: rgba(255, 255, 255, 0.14);
+  --tfrsf-accent: #fb7185;
+  --tfrsf-accent-hover: #f43f5e;
+  --tfrsf-accent-tint: rgba(159, 18, 57, 0.34);
+  --tfrsf-spine: #e11d48;
+  --tfrsf-radius: 12px;
+  --tfrsf-shadow: 0 22px 54px -26px rgba(0, 0, 0, 0.65);
+}
+
+.tfrsf-joomla__surface {
+  background: var(--tfrsf-bg);
+  color: var(--tfrsf-ink);
+  border: 1px solid var(--tfrsf-rule);
+  border-top: 3px solid var(--tfrsf-spine);
+  border-radius: var(--tfrsf-radius);
+  box-shadow: var(--tfrsf-shadow);
+  padding: 20px 22px;
+}
+
+.tfrsf-joomla__header {
+  margin-bottom: 14px;
+}
+
+.tfrsf-joomla__title,
+.tfrsf-joomla__question-title,
+.tfrsf-joomla__result-heading {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--tfrsf-ink);
+  margin: 0;
+}
+
+.tfrsf-joomla__title {
+  font-size: 1.42rem;
+}
+
+.tfrsf-joomla__question-title,
+.tfrsf-joomla__result-heading {
+  font-size: 1.24rem;
+  margin: 0.4rem 0 0.55rem;
+}
+
+.tfrsf-joomla__intro {
+  margin: 0.35rem 0 0;
+  font-size: 0.9rem;
+  color: var(--tfrsf-body);
+}
+
+.tfrsf-joomla__app {
+  border-top: 1px solid var(--tfrsf-rule);
+  padding-top: 14px;
+}
+
+.tfrsf-joomla__bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.tfrsf-joomla__chip {
+  appearance: none;
+  background: var(--tfrsf-surface);
+  color: var(--tfrsf-ink);
+  border: 1px solid var(--tfrsf-rule);
+  border-radius: 9999px;
+  padding: 6px 13px;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 500;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+}
+
+.tfrsf-joomla__chip:hover {
+  border-color: var(--tfrsf-accent);
+}
+
+.tfrsf-joomla__chip[aria-selected="true"] {
+  background: var(--tfrsf-accent-tint);
+  border-color: var(--tfrsf-accent);
+  color: var(--tfrsf-ink);
+  font-weight: 600;
+}
+
+.tfrsf-joomla__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.8rem;
+  color: var(--tfrsf-muted);
+  margin-bottom: 6px;
+}
+
+.tfrsf-joomla__track {
+  width: 100%;
+  height: 4px;
+  background: var(--tfrsf-rule);
+  border-radius: 9999px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.tfrsf-joomla__fill {
+  height: 100%;
+  background: var(--tfrsf-accent);
+  transition: width 180ms ease-out;
+}
+
+.tfrsf-joomla__step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.tfrsf-joomla__diagram {
+  flex: 0 0 84px;
+  width: 84px;
+  height: 105px;
+  color: var(--tfrsf-body);
+}
+
+.tfrsf-joomla__options {
+  display: grid;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+}
+
+.tfrsf-joomla__option-btn {
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  text-align: left;
+  font: inherit;
+  font-size: 0.92rem;
+  color: var(--tfrsf-ink);
+  background: var(--tfrsf-bg);
+  border: 1px solid var(--tfrsf-rule);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.tfrsf-joomla__option-btn:hover {
+  background: var(--tfrsf-surface);
+  border-color: var(--tfrsf-accent);
+}
+
+.tfrsf-joomla button:focus-visible {
+  outline: 2px solid var(--tfrsf-accent);
+  outline-offset: 2px;
+}
+
+.tfrsf-joomla__body {
+  margin: 0.3rem 0 0.6rem;
+  color: var(--tfrsf-body);
+  font-size: 0.92rem;
+}
+
+.tfrsf-joomla__muted {
+  margin: 0 0 0.85rem;
+  color: var(--tfrsf-muted);
+  font-size: 0.84rem;
+}
+
+.tfrsf-joomla__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-bottom: 1px solid var(--tfrsf-rule);
+  padding-bottom: 10px;
+  margin: 10px 0 12px;
+}
+
+.tfrsf-joomla__tab {
+  appearance: none;
+  background: transparent;
+  color: var(--tfrsf-muted);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tfrsf-joomla__tab:hover {
+  color: var(--tfrsf-ink);
+  background: var(--tfrsf-surface);
+}
+
+.tfrsf-joomla__tab[aria-selected="true"] {
+  background: var(--tfrsf-accent-tint);
+  border-color: var(--tfrsf-accent);
+  color: var(--tfrsf-ink);
+}
+
+.tfrsf-joomla__card {
+  margin-top: 10px;
+  padding: 14px 16px;
+  background: var(--tfrsf-surface);
+  border: 1px solid var(--tfrsf-rule);
+  border-radius: 8px;
+}
+
+.tfrsf-joomla__card-title {
+  margin: 0 0 0.45rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--tfrsf-ink);
+}
+
+.tfrsf-joomla__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0.3rem 0 0.65rem;
+}
+
+.tfrsf-joomla__pill {
+  display: inline-block;
+  padding: 4px 11px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  border-radius: 9999px;
+  background: var(--tfrsf-bg);
+  border: 1px solid var(--tfrsf-rule);
+  color: var(--tfrsf-ink);
+}
+
+.tfrsf-joomla__list {
+  margin: 0.4rem 0 0.2rem;
+  padding-left: 1.15rem;
+  color: var(--tfrsf-body);
+}
+
+.tfrsf-joomla__list li {
+  margin-bottom: 0.42rem;
+  font-size: 0.9rem;
+}
+
+.tfrsf-joomla__list strong {
+  color: var(--tfrsf-ink);
+}
+
+.tfrsf-joomla__avoid-group {
+  margin-bottom: 0.85rem;
+}
+
+.tfrsf-joomla__avoid-group:last-child {
+  margin-bottom: 0;
+}
+
+.tfrsf-joomla__avoid-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--tfrsf-accent);
+  margin: 0 0 0.35rem;
+}
+
+.tfrsf-joomla__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 14px;
+}
+
+.tfrsf-joomla__btn {
+  appearance: none;
+  padding: 8px 14px;
+  min-height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--tfrsf-rule);
+  background: var(--tfrsf-surface);
+  color: var(--tfrsf-ink);
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tfrsf-joomla__btn:hover {
+  border-color: var(--tfrsf-accent);
+}
+
+.tfrsf-joomla__link-btn {
+  appearance: none;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: var(--tfrsf-muted);
+  font: inherit;
+  font-size: 0.86rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.tfrsf-joomla__link-btn:hover {
+  color: var(--tfrsf-ink);
+}
+
+@media (max-width: 520px) {
+  .tfrsf-joomla__surface {
+    padding: 16px;
+  }
+  .tfrsf-joomla__step {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .tfrsf-joomla__diagram {
+    width: 72px;
+    height: 90px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tfrsf-joomla__fill,
+  .tfrsf-joomla__chip,
+  .tfrsf-joomla__option-btn {
+    transition: none;
+  }
+}
